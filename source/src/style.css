@@ -145,3 +145,12 @@ pre.tmpl{font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif}
 .cmp .copyhead{margin:0 0 6px}
 .cmp .copyhead button{min-height:36px;padding:0 10px;font-size:13px}
 .retake{margin-top:12px;width:100%}
+
+/* v4: Lesson 3 */
+.checks{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:4px;font-size:15px}
+.checks li.y{color:var(--green)}
+.checks li.n{color:#ffb3b3}
+pre.locked{color:var(--mute);font-style:italic}
+button:disabled{opacity:.45;cursor:not-allowed}
+.mgame .match .mcols{margin-top:4px}
+ul{padding-left:1.2em;margin:6px 0}

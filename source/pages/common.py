@@ -8,7 +8,7 @@ def mine(v, html, inline=False):
 def head(v, vname, n, title, trophy_total, picture, bars):
     return f'''<section class="band">
 <div class="wrap">
-<div class="crumb">{vname} · Lesson {n} of 2 · <a href="../index.html" style="color:var(--mute)">switch version</a></div>
+<div class="crumb">{vname} · Lesson {n} of 3 · <a href="../index.html" style="color:var(--mute)">switch version</a></div>
 <div class="top">
 <h1>{title}</h1>
 <div class="trophy" id="trophy"><span id="tcount">0 / {trophy_total}</span><div class="meter"><i id="tbar"></i></div></div>

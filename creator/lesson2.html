@@ -153,12 +153,21 @@ pre.tmpl{font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif}
 .cmp .copyhead{margin:0 0 6px}
 .cmp .copyhead button{min-height:36px;padding:0 10px;font-size:13px}
 .retake{margin-top:12px;width:100%}
+
+/* v4: Lesson 3 */
+.checks{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:4px;font-size:15px}
+.checks li.y{color:var(--green)}
+.checks li.n{color:#ffb3b3}
+pre.locked{color:var(--mute);font-style:italic}
+button:disabled{opacity:.45;cursor:not-allowed}
+.mgame .match .mcols{margin-top:4px}
+ul{padding-left:1.2em;margin:6px 0}
 </style>
 </head>
 <body data-lesson="l2" data-prefix="sp1c" id="top">
 <section class="band">
 <div class="wrap">
-<div class="crumb">Creator version · Lesson 2 of 2 · <a href="../index.html" style="color:var(--mute)">switch version</a></div>
+<div class="crumb">Creator version · Lesson 2 of 3 · <a href="../index.html" style="color:var(--mute)">switch version</a></div>
 <div class="top">
 <h1>Lesson 2: brief the agent like a manager</h1>
 <div class="trophy" id="trophy"><span id="tcount">0 / 7</span><div class="meter"><i id="tbar"></i></div></div>
@@ -190,7 +199,7 @@ pre.tmpl{font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif}
 </section><section class="band alt">
 <div class="wrap">
 <h2>Unlock the lesson</h2>
-<p class="hint">Each card has a learning part, then a test. Pass all seven to unlock what you built.</p>
+<p class="hint">Each card has a learning part, then a test. Pass all seven to unlock Lesson 3.</p>
 <div class="locks" id="locks">
 <details><summary><span class="lk">1</span>The full job, not a step</summary><div class="body"><div class="learn"><p>The video says top users hand over the whole outcome. A step makes the agent wait for you after every move; the whole job lets it plan the order itself.</p><div class="vs"><div class="bad"><b>Wrong: a step</b>Make a header for the site.</div><div class="good"><b>Right: the full job</b>Build the whole site that gets customers to order.</div></div></div><div class="testdiv">Test</div><div class="test"><div class="try quiz" data-quiz="l2q1" data-answer="c"><div class="tryhead">Try it now<span class="st">Pick one</span></div><p class="q">Which one is a full job?</p><div class="choices"><button type="button" class="choice" data-k="a" data-why="That is one step. The agent stops and waits for the next.">Make a header for the bakery site.</button><button type="button" class="choice" data-k="b" data-why="Still a step, and no outcome to aim at.">Pick some colors for the site.</button><button type="button" class="choice" data-k="c" data-why="The whole outcome, so the agent can plan the order itself.">Build the whole bakery site that gets customers to order a cake.</button><button type="button" class="choice" data-k="d" data-why="A step. Useful, but the agent cannot plan around it.">Fix the footer.</button></div><p class="fb" aria-live="polite"></p></div></div></div></details><details><summary><span class="lk">2</span>Why: the intent behind it</summary><div class="body"><div class="learn"><p>The why lets the agent make the calls you didn't think of. If it knows orders are the goal, it puts the order button where people see it without being told.</p><div class="vs"><div class="bad"><b>Wrong: no why</b>Add an order form.</div><div class="good"><b>Right: with why</b>A written order is the only goal, so the form is the most important thing on the page.</div></div></div><div class="testdiv">Test</div><div class="test"><div class="try quiz" data-quiz="l2q2" data-answer="c"><div class="tryhead">Try it now<span class="st">Pick one</span></div><p class="q">Which line gives the agent the why?</p><div class="choices"><button type="button" class="choice" data-k="a" data-why="That is a task with no reason behind it.">Add an order form.</button><button type="button" class="choice" data-k="b" data-why="A style choice, not the intent.">Use pink and brown.</button><button type="button" class="choice" data-k="c" data-why="Now the agent can make calls you never mentioned, like moving the button up top.">Orders are the only goal, so the order button matters most.</button><button type="button" class="choice" data-k="d" data-why="Vague, and still no reason.">Make it nice.</button></div><p class="fb" aria-live="polite"></p></div></div></div></details><details><summary><span class="lk">3</span>Guardrails: few, calm, specific</summary><div class="body"><div class="learn"><p>A few hard limits, written plainly. The video warns against ALL-CAPS "CRITICAL" or "MUST" wording, because it makes models overreact.</p><div class="vs"><div class="bad"><b>Wrong: shouting</b>CRITICAL: you MUST NEVER use paid tools!!!</div><div class="good"><b>Right: calm</b>Use only free tools. If something needs paying for, stop and ask me.</div></div></div><div class="testdiv">Test</div><div class="test"><div class="try quiz" data-quiz="l2q3" data-answer="b"><div class="tryhead">Try it now<span class="st">Pick one</span></div><p class="q">Which guardrail will an agent follow best?</p><div class="choices"><button type="button" class="choice" data-k="a" data-why="Shouting makes models overreact near the rule.">CRITICAL: you MUST NEVER use paid tools!!!</button><button type="button" class="choice" data-k="b" data-why="Calm, specific, and it says what to do when the limit is hit.">Use only free tools. If something needs paying for, stop and ask me.</button><button type="button" class="choice" data-k="c" data-why="Too vague to follow or check.">Be careful with money.</button><button type="button" class="choice" data-k="d" data-why="Names no limit at all.">Don&#x27;t do anything bad.</button></div><p class="fb" aria-live="polite"></p></div></div></div></details><details><summary><span class="lk">4</span>Done looks like, plus self-checks</summary><div class="body"><div class="learn"><p>Describe done as things you could test, then tell the agent to run those tests itself before it reports. The video credits this to Boris Cherny, who created Claude Code.</p><div class="vs"><div class="bad"><b>Wrong: vague</b>Make it look good.</div><div class="good"><b>Right: testable</b>Loads under 3 seconds on a phone. The test order arrives. Show me the result.</div></div></div><div class="testdiv">Test</div><div class="test"><div class="try quiz" data-quiz="l2q4" data-answer="c"><div class="tryhead">Try it now<span class="st">Pick one</span></div><p class="q">Which &quot;done&quot; can the agent check by itself?</p><div class="choices"><button type="button" class="choice" data-k="a" data-why="Nobody can test &quot;good&quot;.">Make it look good.</button><button type="button" class="choice" data-k="b" data-why="Same problem: no check to run.">Make it professional.</button><button type="button" class="choice" data-k="c" data-why="Two tests the agent can run, plus the order to run them.">Loads on a phone in under 3 seconds and the test order reaches my inbox. Run these checks and show me.</button><button type="button" class="choice" data-k="d" data-why="That hands the call back to the agent with nothing to measure.">Done when you think it is done.</button></div><p class="fb" aria-live="polite"></p></div></div></div></details><details><summary><span class="lk">5</span>Can&#x27;t fill the four? Get interviewed</summary><div class="body"><div class="learn"><p>When the job is still fuzzy, the video's move is to flip it: the agent asks, you answer, and it writes the brief.</p><div class="copyhead"><b>Interview prompt</b><button type="button" data-copy="interview">Copy</button></div><pre id="interview" class="tmpl">Before doing anything, interview me so you can write a full brief for this job. Ask me questions until you can cover the full job, why it matters, the guardrails, and what done looks like with checks you can run yourself. Then show me the brief in four parts and wait for my go.</pre></div><div class="testdiv">Test</div><div class="test"><div class="try quiz" data-quiz="l2q5" data-answer="b"><div class="tryhead">Try it now (1 of 2)<span class="st">Pick one</span></div><p class="q">You know you need a site but can&#x27;t say what done looks like. What now?</p><div class="choices"><button type="button" class="choice" data-k="a" data-why="A blank line means the agent guesses, and guesses are what cause redirects.">Send the four lines with &quot;Done: TBD&quot;</button><button type="button" class="choice" data-k="b" data-why="The agent pulls the missing line out of you.">Paste the interview prompt and answer its questions</button></div><p class="fb" aria-live="polite"></p></div></div></div></details><details><summary><span class="lk">6</span>The blank work order</summary><div class="body"><div class="learn"><p>Paste this at the top of any agent job and fill the four lines.</p><div class="copyhead"><b>Brief template</b><button type="button" data-copy="tmpl">Copy</button></div><pre id="tmpl" class="tmpl">Full job: [the whole outcome, not a step]
 Why: [what this is for, and the one result that matters]
@@ -198,7 +207,7 @@ Guardrails: [a few plain limits; what to do if one is hit]
 Done looks like: [testable checks]. Run these checks yourself and show me the results before you report back.</pre></div><div class="testdiv">Test</div><div class="test"><div class="try typed"><div class="tryhead">Try it now<span class="st">Saved as you type</span></div><p class="q">Fill the work order for a real job of your own.</p><p class="later">Finish the lesson. Everything you write is waiting for you at the end.</p><div class="field"><label for="l2_job">Full job<small>The whole outcome, not a step.</small></label><textarea id="l2_job" data-save="l2_job" data-min="8" placeholder=""></textarea><div class="frow"><span>Not answered yet</span><button type="button">Copy</button></div></div><div class="field"><label for="l2_why">Why<small>What it is for, and the one result that matters.</small></label><textarea id="l2_why" data-save="l2_why" data-min="8" placeholder=""></textarea><div class="frow"><span>Not answered yet</span><button type="button">Copy</button></div></div><div class="field"><label for="l2_guard">Guardrails<small>A few calm limits, and what to do if one is hit.</small></label><textarea id="l2_guard" data-save="l2_guard" data-min="8" placeholder=""></textarea><div class="frow"><span>Not answered yet</span><button type="button">Copy</button></div></div><div class="field"><label for="l2_done">Done looks like<small>Checks the agent can run itself.</small></label><textarea id="l2_done" data-save="l2_done" data-min="8" placeholder=""></textarea><div class="frow"><span>Not answered yet</span><button type="button">Copy</button></div></div><button type="button" class="groupcopy" data-copygroup="1">Copy all four, with titles</button></div></div></div></details><details><summary><span class="lk">7</span>Drill and pass or fail</summary><div class="body"><div class="learn"><ol><li>Pick a real agent job.</li><li>Send it your filled work order. If a line is still blank, use the interview prompt first.</li><li>Let the agent run without stepping in.</li></ol><div class="pass"><div class="ok"><b>Pass</b><br>The first run passes its own checks, and your fixes are small.</div><div class="no"><b>Fail</b><br>You had to redirect it. Find which of the four lines was missing.</div></div></div><div class="testdiv">Test</div><div class="test"><div class="try quiz" data-quiz="l2q7" data-answer="b"><div class="tryhead">Try it now<span class="st">Pick one</span></div><p class="q">Your first run needed redirecting. What is the first move?</p><div class="choices"><button type="button" class="choice" data-k="a" data-why="Shouting makes it worse, per card 3.">Rewrite the brief in ALL CAPS so it listens</button><button type="button" class="choice" data-k="b" data-why="The fix lives in the brief, not in more pushing.">Find which of the four lines was missing or vague, fix it, rerun</button><button type="button" class="choice" data-k="c" data-why="Per the video, beginners quit about 19% of the time versus 5 to 7% for top users. Fix the brief instead.">Give up on agents for this job</button><button type="button" class="choice" data-k="d" data-why="That puts all the planning and the work back on you.">Do the job yourself</button></div><p class="fb" aria-live="polite"></p></div><div class="try typed"><div class="tryhead">Try it now<span class="st">Saved as you type</span></div><p class="q">Lock in the drill.</p><p class="later">Finish the lesson. Everything you write is waiting for you at the end.</p><div class="field"><label for="l2_task">Which real job gets this brief first?</label><input type="text" id="l2_task" data-save="l2_task" data-min="3" placeholder="" autocomplete="off"><div class="frow"><span>Not answered yet</span><button type="button">Copy</button></div></div></div></div></div></details>
 </div>
 <div class="saved"><h2 style="margin-top:8px">Take these with you</h2><div class="copyhead"><b>1. Master prompt: save this</b><button type="button" data-copy="master">Copy</button></div><p class="src">Your filled work order. Paste it at the top of the job.</p><pre id="master" class="tmpl"></pre><div class="copyhead" style="margin-top:16px"><b>2. Protocol: work this into your setup later</b><button type="button" data-copy="protocol">Copy</button></div><p class="src">The lesson as a standing rule your agent follows on every job.</p><pre id="protocol" class="tmpl"></pre></div>
-<div class="plat" id="plat">Platinum: Lesson 2 complete.</div><div class="next"><a id="nextbtn" class="nextbtn locked" href="finish.html" aria-disabled="true" tabindex="-1"><span>See what you built</span><span class="ico" aria-hidden="true">🔒</span></a><p class="nextnote" id="nextnote"></p></div>
+<div class="plat" id="plat">Platinum: Lesson 2 complete.</div><div class="next"><a id="nextbtn" class="nextbtn locked" href="lesson3.html" aria-disabled="true" tabindex="-1"><span>Go to Lesson 3: messages between your AIs</span><span class="ico" aria-hidden="true">🔒</span></a><p class="nextnote" id="nextnote"></p></div>
 <p class="src" style="margin-top:22px">The video says top users make about 70% of the plan decisions and 20% of the execution. Not checked against the raw studies.</p>
 <p class="src" style="margin-top:22px">Built from <a href="https://www.youtube.com/watch?v=81Jg17dQz1A" style="color:var(--sky)">Ben AI's video</a> on how top Claude users work. Study numbers are the video's and were not checked against the raw studies.</p>
 </div>
@@ -289,12 +298,57 @@ function prefOk(f){
  return has('structure')&&has('vis')&&has('speed')&&has('lead')&&has('read')&&otherOk&&(!m||!!m.dataset.ok);
 }
 
+
+/* ---------- Lesson 3: messages between AIs ---------- */
+const TYPES=['request','answer','report','question','handoff','decision_log','status_check'];
+const N3=()=>({proj:val('l3_proj')||'Bakery Site',planner:val('l3_planner')||'Planner',builder:val('l3_builder')||'Builder'});
+const named=()=>!!(val('l3_planner')&&val('l3_builder'));
+const hdr=(type,to,from)=>{const n=N3();return `[PROJECT:${n.proj}][TO:${to||n.builder}][FROM:${from||n.planner}][TYPE:${type||'request'}]`};
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const W3=[['l3_job','Full job'],['l3_why','Why'],['l3_guard','Guardrails'],['l3_done','Done looks like']];
+const woMsg=()=>hdr('request')+'\n'+W3.map(([id,t])=>t+': '+(val(id)||'[not filled yet]')).join('\n');
+const qMsg=()=>{const n=N3();return hdr('question',n.planner,n.builder)+`\nQUESTION FOR ${n.planner}: the photo gallery needs a paid photo tool the plan did not cover. Pay for it, or drop the gallery?\nBlocks: the gallery section only.\nI stopped work on the gallery. Everything else keeps going.`};
+const repMsg=()=>{const n=N3();return hdr('report',n.planner,n.builder)+'\nBUILT: menu page with prices at the top; order form.\nCUT: the blog page, because it was not in the plan.\nDID NOT WORK: the test order email never arrived.\nNEEDS YOU: which email address should orders go to?'};
+const scMsg=()=>{const n=N3();return hdr('status_check',n.planner,n.builder)+`\nCHECK: progress | ${today()} | #1\nMenu page done. Order form working.\nPhotos next.\nNo blockers.`};
+const rules=()=>{const n=N3();return `How my AIs pass messages (standing instruction)
+I use two AIs: ${n.planner} plans and ${n.builder} builds. I carry every message between them by copy and paste.
+1. Boxes: any message meant for the other AI goes in its own copy box, complete and ready to paste, even one line. Never tell me in a sentence what to say to the other AI. Any short value I have to type or paste somewhere else (a name, a title, a file name, a link, a one-line command) gets its own box, alone, with nothing else in it.
+2. Header: every message to the other AI starts with [PROJECT:<one project>][TO:<AI>][FROM:<AI>][TYPE:<request|answer|report|question|handoff|decision_log|status_check>]. One project per message.
+3. Work orders: a message that assigns work uses my brief fields, in this order: Full job, Why, Guardrails, Done looks like.
+4. Roles: ${n.planner} asks me the questions and makes the plan, including which tools to use. It looks for a free option first. If only a paid option makes sense, it brings it to me with the cost, a one-time fee over a subscription. ${n.builder} builds only what the plan says and never asks me about customers, the offer, pricing, tools or priorities. Those questions go to ${n.planner}.
+5. Blocked: if ${n.builder} is blocked, including finding a cost the plan did not cover, it sends one message headed "QUESTION FOR ${n.planner}" that states the question and what it blocks, then stops work on that part.
+6. Locked: every hand-off lists the decisions I have made under LOCKED. Nobody reopens or re-asks them. Only I can unlock one.
+7. Reports: ${n.builder} reports back with BUILT (what was built), CUT (what was cut, and why), DID NOT WORK (what failed), NEEDS ME (anything only I can decide).
+8. Status checks: use TYPE:status_check. The second line is always CHECK: <progress|blocker|health> | <YYYY-MM-DD> [time only if you actually know it, never guessed] | #<your own count today, per project>. Then up to 3 short lines. Anything longer is a report.`};
+
+/* the card 7 check: returns [label, ok] rows */
+function checkMsg(raw,names){
+ const t=(raw||'').replace(/\r/g,'').trim(),lines=t.split('\n'),first=(lines[0]||'').trim();
+ const m=first.match(/^\[\s*PROJECT\s*:\s*([^\]]*?)\s*\]\s*\[\s*TO\s*:\s*([^\]]*?)\s*\]\s*\[\s*FROM\s*:\s*([^\]]*?)\s*\]\s*\[\s*TYPE\s*:\s*([^\]]*?)\s*\]$/i);
+ const lc=x=>(x||'').trim().toLowerCase();
+ const proj=m?m[1]:'',to=m?m[2]:'',from=m?m[3]:'',type=m?m[4]:'';
+ const two=[lc(names.planner),lc(names.builder)];
+ const projCount=(t.match(/\[\s*PROJECT\s*:/gi)||[]).length;
+ const rest=lines.slice(1).join('\n').trim();
+ return [
+  ['The header comes first, before anything else', /^\[\s*PROJECT\s*:/i.test(t)],
+  ['All four tags, in order: PROJECT, TO, FROM, TYPE, each filled in', !!m&&!!proj&&!!to&&!!from&&!!type],
+  ['One project only', !!m&&!!proj&&projCount===1&&!/,|&|\/|\+|\band\b/i.test(proj)],
+  ['A valid TYPE: '+TYPES.join(', '), !!m&&TYPES.includes(lc(type))],
+  ['From one of your AIs to the other ('+names.planner+' or '+names.builder+')', !!m&&lc(to)!==lc(from)&&two.includes(lc(to))&&two.includes(lc(from))],
+  ['A real message under the header', rest.replace(/\s+/g,' ').length>=12],
+  ['Its own box: one message, nothing else mixed in', projCount===1&&/^\[/.test(t)]
+ ];
+}
+
 /* ---------- take-home kit ---------- */
 const KIT=[
  ['My answer-style block','Lesson 1. Give this to your agent as a standing instruction.',()=>val('l1_block')],
  ['My answer-style block, Version 1','Lesson 1. Your first try, kept when you retook the questions.',()=>val('l1_block_v1'),true],
  ['My work order','Lesson 2. Your master prompt: paste it at the top of a job.',()=>WO.some(([id])=>val(id))?master():''],
- ['My brief protocol','Lesson 2. A standing rule to build into your setup.',()=>S.get('pass:l2')?PROTOCOL:'']
+ ['My brief protocol','Lesson 2. A standing rule to build into your setup.',()=>S.get('pass:l2')?PROTOCOL:''],
+ ['My message rules','Lesson 3. Paste this into each of your AIs as a standing instruction.',()=>named()?rules():''],
+ ['My first message','Lesson 3. Your first checked message from one AI to the other.',()=>S.get('q:l3check')==='ok'?val('l3_msg'):'']
 ];
 
 document.addEventListener('DOMContentLoaded',()=>{
@@ -338,6 +392,12 @@ document.addEventListener('DOMContentLoaded',()=>{
   if(S.get('q:'+id)==='ok'){const b=bs.find(x=>x.dataset.k===ans);if(b)win(b,true)}
  });
 
+ /* Lesson 3, card 4: pull the Lesson 2 work order in once */
+ let pulled=0;
+ if(document.getElementById('l3_job'))[['l3_job','l2_job'],['l3_why','l2_why'],['l3_guard','l2_guard'],['l3_done','l2_done']].forEach(([a,b])=>{
+  if(S.get('f:'+a)===null&&val(b)){S.set('f:'+a,val(b));pulled++}});
+ if(S.get('l3_pulled')||pulled){S.set('l3_pulled','1');const pe=document.getElementById('pulled');if(pe)pe.textContent='Pulled in from your Lesson 2 work order. Change anything you like.'}
+
  /* typed answers */
  document.querySelectorAll('[data-save]').forEach(el=>{
   const id=el.dataset.save,min=+(el.dataset.min||1),wrap=el.closest('.field'),st=wrap.querySelector('.frow span');
@@ -378,6 +438,63 @@ document.addEventListener('DOMContentLoaded',()=>{
    v.addEventListener('drop',e=>{e.preventDefault();v.classList.remove('drop');tryMatch(sel,v)});
   });
   mark();
+ }
+
+
+ /* match games (Lesson 3): tap left then right, or drag */
+ document.querySelectorAll('.mgame').forEach(g=>{
+  const key='match:'+g.dataset.game;let got={};try{got=JSON.parse(S.get(key)||'{}')}catch(e){}
+  const jobs=[...g.querySelectorAll('.mjob')],vis=[...g.querySelectorAll('.mvis')],fb=g.querySelector('.fb'),st=g.querySelector('.st');
+  let sel=null;
+  const mark=()=>{
+   jobs.forEach(j=>{const ok=!!got[j.dataset.m];j.classList.toggle('ok',ok);j.disabled=ok;j.draggable=!ok;
+    j.querySelector('small').textContent=ok?'→ '+g.querySelector(`.mvis[data-v="${j.dataset.m}"] span`).textContent:''});
+   vis.forEach(v=>v.classList.toggle('ok',!!got[v.dataset.v]));
+   const all=jobs.every(j=>got[j.dataset.m]);g.dataset.ok=all?'1':'';g.classList.toggle('done',all);
+   st.textContent=all?'All matched':jobs.filter(j=>got[j.dataset.m]).length+' of '+jobs.length+' matched';
+  };
+  const pick=j=>{if(got[j.dataset.m])return;sel=j;jobs.forEach(x=>x.classList.toggle('sel',x===j));fb.className='fb';fb.textContent='Now tap the match for: '+j.dataset.label};
+  const tryIt=(j,v)=>{
+   if(!j||got[j.dataset.m])return;
+   if(v.dataset.v===j.dataset.m){got[j.dataset.m]=1;S.set(key,JSON.stringify(got));sel=null;jobs.forEach(x=>x.classList.remove('sel'));
+    fb.className='fb yes';fb.textContent='Right. '+j.dataset.label+' → '+v.querySelector('span').textContent+'.';tone(true);mark();update()}
+   else{tone(false);fb.className='fb no';fb.textContent='Not quite. '+v.querySelector('span').textContent+' is for '+v.dataset.what+'. Try another.';
+    [j,v].forEach(x=>{x.classList.add('bad');setTimeout(()=>x.classList.remove('bad'),700)})}
+  };
+  jobs.forEach(j=>{j.addEventListener('click',()=>pick(j));j.addEventListener('dragstart',e=>{pick(j);try{e.dataTransfer.setData('text/plain',j.dataset.m)}catch(x){}})});
+  vis.forEach(v=>{
+   v.addEventListener('click',()=>{if(sel)tryIt(sel,v);else{fb.className='fb';fb.textContent='Tap one on the left first.'}});
+   v.addEventListener('dragover',e=>{e.preventDefault();v.classList.add('drop')});
+   v.addEventListener('dragleave',()=>v.classList.remove('drop'));
+   v.addEventListener('drop',e=>{e.preventDefault();v.classList.remove('drop');tryIt(sel,v)});
+  });
+  mark();
+ });
+
+ /* Lesson 3, card 7: check the first message */
+ const mc=document.getElementById('msgcheck');
+ if(mc){
+  const ta=document.getElementById('l3msg'),ul=document.getElementById('checks'),fin=document.getElementById('finalmsg'),cp=document.getElementById('copymsg'),
+   send=document.getElementById('sendstep'),st=mc.querySelector('.st');
+  const setPass=(ok,txt)=>{
+   mc.dataset.ok=ok?'1':'';mc.classList.toggle('done',ok);cp.disabled=!ok;fin.classList.toggle('locked',!ok);
+   fin.textContent=ok?txt:'Pass the check to unlock this box.';send.classList.toggle('shut',!ok);
+   st.textContent=ok?'Passed':'Write, then check';
+  };
+  const paint=rows=>{ul.innerHTML='';rows.forEach(([l,ok])=>{const li=document.createElement('li');li.className=ok?'y':'n';li.textContent=(ok?'✓ ':'✗ ')+l;ul.appendChild(li)})};
+  const d=S.get('f:l3_draft');if(d!==null)ta.value=d;
+  if(S.get('q:l3check')==='ok'&&val('l3_msg')&&ta.value.trim()===val('l3_msg')){paint(checkMsg(ta.value,N3()));setPass(true,val('l3_msg'))}
+  ta.addEventListener('input',()=>{S.set('f:l3_draft',ta.value);
+   if(mc.dataset.ok){setPass(false);S.del('q:l3check');ul.innerHTML='<li class="n">You changed it. Check it again.</li>';update()}});
+  document.getElementById('starthdr').addEventListener('click',()=>{
+   const h=hdr('request');ta.value=ta.value.trim().startsWith('[')?ta.value:h+'\n'+ta.value;ta.dispatchEvent(new Event('input'));ta.focus()});
+  document.getElementById('checkmsg').addEventListener('click',()=>{
+   const rows=checkMsg(ta.value,N3()),ok=rows.every(r=>r[1]);paint(rows);
+   if(ok){const txt=ta.value.replace(/\r/g,'').trim();S.set('f:l3_msg',txt);S.set('q:l3check','ok');setPass(true,txt);tone(true)}
+   else{S.del('q:l3check');setPass(false);tone(false)}
+   update();
+  });
+  cp.addEventListener('click',()=>{if(mc.dataset.ok)copyText(fin.textContent,cp)});
  }
 
  /* preference questionnaire */
@@ -446,10 +563,17 @@ document.addEventListener('DOMContentLoaded',()=>{
 
  /* group copy (work order) and live blocks */
  document.querySelectorAll('[data-copygroup]').forEach(b=>b.addEventListener('click',()=>copyText(workOrder(),b)));
- const live=()=>{const m=document.getElementById('master');if(m)m.textContent=master();const p=document.getElementById('protocol');if(p)p.textContent=PROTOCOL};
+ const live=()=>{const m=document.getElementById('master');if(m)m.textContent=master();const p=document.getElementById('protocol');if(p)p.textContent=PROTOCOL;
+  if(document.body.dataset.lesson!=='l3')return;
+  const n=N3();document.querySelectorAll('[data-name]').forEach(e=>{e.textContent=n[e.dataset.name]});
+  const put=(id,fn)=>{const e=document.getElementById(id);if(e)e.textContent=fn()};
+  put('hdr',()=>hdr('request'));put('womsg',woMsg);put('qmsg',qMsg);put('repmsg',repMsg);put('scmsg',scMsg);
+  put('rules',()=>named()?rules():'Name your two AIs in card 3 first. Your rules block appears here.');
+  const sn=document.getElementById('samename');if(sn)sn.textContent=named()&&n.planner.toLowerCase()===n.builder.toLowerCase()?'Give your two AIs different names, so each message has a clear TO and FROM.':'';
+ };
 
  /* cards, meter, unlock */
- const done=c=>[...c.querySelectorAll('.quiz,[data-save][data-min],#prefs')].every(x=>x.dataset.ok);
+ const done=c=>[...c.querySelectorAll('.quiz,[data-save][data-min],#prefs,.mgame,.msgcheck')].every(x=>x.dataset.ok);
  function update(){
   live();
   if(!ds.length)return;

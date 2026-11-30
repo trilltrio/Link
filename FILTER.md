@@ -17,3 +17,9 @@ Art piece: finish.html in each version collects the answer-style block, work ord
 
 ## Also removed (guardrail: nothing personal, creator adds nothing)
 Auto Sin Rollo example and Silerio examples -> general bakery website. 150-word cap (was an addition by Claude, not the video or Didier). Visual-by-job table moved to Didier version only.
+
+# Lesson 3, Inter-Agent Communication (2026-11-30)
+Source: INTER_AGENT protocol v1.3 (Drive shared copy, read only). Same in both versions; nothing personal, no Didier additions, no Goodnight or Continuation.
+Cards: 1 messenger (quiz), 2 paste-ready box (wrong/right + quiz), 3 routing header (student names project + two AIs, page builds header; match situation to TYPE), 4 work orders (pulls the Lesson 2 work order in; quiz + fields), 5 planner and builder + QUESTION FOR (quiz), 6 LOCKED / builder report / status check (match game), 7 rules block + first message checked on 7 points (copy unlocks on pass) + "Did it reply in the right format?" yes/no.
+Art piece: finish.html adds "My message rules" and "My first message".
+Chain: Lesson 2 next button now goes to Lesson 3; Lesson 3 goes to finish.
