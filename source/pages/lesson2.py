@@ -112,12 +112,12 @@ def body(v, vname):
     return top + f'''<section class="band alt">
 <div class="wrap">
 <h2>Unlock the lesson</h2>
-<p class="hint">Each card has a learning part, then a test. Pass all seven to unlock what you built.</p>
+<p class="hint">Each card has a learning part, then a test. Pass all seven to unlock Lesson 3.</p>
 <div class="locks" id="locks">
 {c1}{c2}{c3}{c4}{c5}{c6}{c7}
 </div>
 {split}
-{nextblock('finish.html', 'See what you built', 'Platinum: Lesson 2 complete.')}
+{nextblock('lesson3.html', 'Go to Lesson 3: messages between your AIs', 'Platinum: Lesson 2 complete.')}
 <p class="src" style="margin-top:22px">The video says top users make about 70% of the plan decisions and 20% of the execution. Not checked against the raw studies.</p>
 {credit()}
 </div>

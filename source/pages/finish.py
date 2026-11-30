@@ -11,9 +11,9 @@ def body(v, vname):
 {mine(v, '<p style="margin:4px 0 0">This take-home page, collecting every block in one place.</p>')}
 <button type="button" id="copyall" class="groupcopy">Copy all</button>
 <div class="kit" id="kit"></div>
-<div class="kitem empty" style="margin-top:16px"><b>More blocks coming</b><p class="src" style="margin:6px 0 0">Lessons 3 and up add their blocks here.</p></div>
+<div class="kitem empty" style="margin-top:16px"><b>More blocks coming</b><p class="src" style="margin:6px 0 0">Lesson 4 and up add their blocks here.</p></div>
 <p class="src" style="margin-top:18px">Saved on this phone only. Copy everything before you clear your browser.</p>
-<p style="margin-top:18px"><a href="lesson1.html" style="color:var(--sky)">Lesson 1</a> · <a href="lesson2.html" style="color:var(--sky)">Lesson 2</a></p>
+<p style="margin-top:18px"><a href="lesson1.html" style="color:var(--sky)">Lesson 1</a> · <a href="lesson2.html" style="color:var(--sky)">Lesson 2</a> · <a href="lesson3.html" style="color:var(--sky)">Lesson 3</a></p>
 <p style="margin-top:22px"><button type="button" id="reset">Start over</button></p>
 {credit()}
 </div>

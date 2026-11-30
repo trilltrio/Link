@@ -63,7 +63,7 @@ def build():
     (out/'index.html').write_text(page(idx.TITLE, 'home', idx.body()))
     for v, (vname, prefix) in VERSIONS.items():
         d = out/v; d.mkdir(exist_ok=True)
-        for name in ['lesson1', 'lesson2', 'finish']:
+        for name in ['lesson1', 'lesson2', 'lesson3', 'finish']:
             mod = importlib.import_module('pages.'+name)
             (d/f'{name}.html').write_text(page(mod.TITLE, mod.LESSON, mod.body(v, vname), prefix))
     for old in ['lesson1', 'lesson2', 'lesson3']:  # old v1 addresses
